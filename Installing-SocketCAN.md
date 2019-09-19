@@ -8,7 +8,7 @@ Installing SocketCAN is rather easy. In fact, it just needs to install Debian/Ub
 
 `sudo apt-get install can-utils`
 
-You can find the detailed installation and configuration commands in the following [web site]https://wiki.linklayer.com/index.php/SocketCAN. However, I copied some parts below to avoid the reader jumping from a site to another ans ease its life.
+You can find the detailed installation and configuration commands in the following [web site](https://wiki.linklayer.com/index.php/SocketCAN). However, I copied some parts below to avoid the reader jumping from a site to another ans ease its life.
 
 # Enabling SocketCAN
 
