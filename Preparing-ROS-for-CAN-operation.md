@@ -32,3 +32,16 @@ can_dev                28672  0
 can_raw                20480  0
 can                    24576  1 can_raw
 ```
+### Setting CANOpen device name
+
+You certainly noticed that sometime, when you plug out an USB device and plug it in again after a small while, its device name changes. For example, `/dev/ttyUSB0` could have changed to `/dev/ttyUSB1`.This is not a big issue when you deal manually with software,  but it quickly become very annoying when you would like to automate scripts, software, etc. We would like to make sure that USB device name is predictable and remains the same.
+
+Solving that issue is rather easy. You just have to add a `udev` rule. To do that,  go into folder `/etc/udev/rules.d`. In that folder, create a file called `99-usb_can.rules` (or another name, but with .rules extension). In that file, add the following parameter:
+```
+SUBSYSTEM=="tty", ATTRS{idVendor}=="0403", ATTRS{idProduct}=="6001", SYMLINK+="canbus"
+```
+In our case, we would like to make sure our [CANUSB](http://www.can232.com/) device is always connected to the same device drive, for example `/etc/ttyUSB0`.
+
+If you unplug and plug again your USB device, you will seen a new link entry /etc/canbus pointing to the USB device name (/etc/ttyUSB0 for example). The real device name might change, but the link on it will always be the one defined above.
+
+You can find the idVendor and idProduct in he log file, with the dmesg command.
