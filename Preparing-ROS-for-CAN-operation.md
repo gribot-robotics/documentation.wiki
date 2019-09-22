@@ -95,3 +95,17 @@ Type the following command:
 cansend can0 60B#23.00.20.01.f4.01.00.00
 ```
 This will tell controller with id 11 to run the motor at 1000rpm. The motor should run for a small while. If you want to run it longer, you have to re-submit the command.
+
+## Testing if ros_canopen is working
+
+Now, you can test if `ros_canopen` is working. Just type the followingcommand:
+```
+rosrun socketcan_interface socketcan_dump can0
+```
+and you should see something like:
+```
+s 70b	1 5
+s 70b	1 5
+s 70b	1 5
+...
+```
