@@ -89,4 +89,9 @@ can0  70B   [1]  05
 ```
 ## Sending a command to the controller
 
-Now that the keep alive packets are arriving, it is time to check if we can send commands to run the motor.
+Now that the keep alive packets are arriving, it is time to check if we can send commands to run the motor. If everything went correctly in the steps below and the Keya brushless controller is configured as described above, you can test if the motor is running.
+Type the following command:
+```
+cansend can0 60B#23.00.20.01.f4.01.00.00
+```
+This will tell controller with id 11 to run the motor at 1000rpm. The motor should run for a small while. If you want to run it longer, you have to re-submit the command.
