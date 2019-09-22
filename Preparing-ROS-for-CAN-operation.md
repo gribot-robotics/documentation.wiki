@@ -45,3 +45,25 @@ In our case, we would like to make sure our [CANUSB](http://www.can232.com/) dev
 If you unplug and plug again your USB device, you will seen a new link entry `/etc/canbus` pointing to the USB device name (`/etc/ttyUSB0` for example). The real device name might change, but the link on it will always be the one defined above. You can now acess the CANUSB device via `/dev/canbus`.
 
 You can find the idVendor and idProduct in he log file, with the dmesg command.
+
+### Create the network device
+
+Create a file, called init_can, in the folder where your ROS configuration are stored. The file should contain the following commands:
+```
+#!/bin/bash
+#
+# This script initialize socketCAN.
+# It is based on the ssumption that
+# CAN drivers are automatically
+# loaded at boot time.
+#
+
+# set -x
+
+echo "Initialize SocketCAN"
+
+sudo slcand -o -c -f -s4 /dev/canbus can0
+sleep 2
+sudo ifconfig can0 up
+```
+For the [gribot](https://gribot.org) project, we put it under `gribot/script`. This is fine for development, but has to be automatized in production.
