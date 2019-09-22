@@ -40,8 +40,8 @@ Solving that issue is rather easy. You just have to add a `udev` rule. To do tha
 ```
 SUBSYSTEM=="tty", ATTRS{idVendor}=="0403", ATTRS{idProduct}=="6001", SYMLINK+="canbus"
 ```
-In our case, we would like to make sure our [CANUSB](http://www.can232.com/) device is always connected to the same device drive, for example `/etc/ttyUSB0`.
+In our case, we would like to make sure our [CANUSB](http://www.can232.com/) device is always connected to the same device drive, which is `/dev/canbus`.
 
-If you unplug and plug again your USB device, you will seen a new link entry /etc/canbus pointing to the USB device name (/etc/ttyUSB0 for example). The real device name might change, but the link on it will always be the one defined above.
+If you unplug and plug again your USB device, you will seen a new link entry `/etc/canbus` pointing to the USB device name (`/etc/ttyUSB0` for example). The real device name might change, but the link on it will always be the one defined above. You can now acess the CANUSB device via `/dev/canbus`.
 
 You can find the idVendor and idProduct in he log file, with the dmesg command.
