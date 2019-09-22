@@ -14,7 +14,11 @@ You can find the detailed installation and configuration commands in the followi
 
 By default, the SocketCAN device drivers are not automatically loaded by Linux at boot time on all systems: you may need to enable the relevant linux kernel modules. You can manually load these modules with the following command:
 
-`sudo modprobe can sudo modprobe vcan sudo modprobe slcan`
+`sudo modprobe can`
+
+`sudo modprobe vcan`
+
+`sudo modprobe slcan`
 
 # Loading kernel modules at boot time
 
