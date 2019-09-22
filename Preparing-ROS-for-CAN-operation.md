@@ -5,9 +5,9 @@
 Before using the [KYDBL 2430-1E](https://gribot.org/kydbl-2430-1e-brushless-controller/) brushless controller with ROS, SocketCAN and CANOpen, we need to configure SocketCAN  the ROS CANOpen stack.
 The steps are the following:
 
-1.  Setup SocketCAN for automatic startup
-1.  Create the network device
-1.  The rest will come later :innocent:
+1. Setup SocketCAN for automatic startup
+1. Create the network device
+1. Test if communication work properly
 
 ## Setup SocketCAN for automatic startup
 
