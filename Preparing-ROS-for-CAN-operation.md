@@ -87,3 +87,6 @@ can0  70B   [1]  05
 can0  70B   [1]  05
 ...
 ```
+## Sending a command to the controller
+
+Now that the keep alive packets are arriving, it is time to check if we can send commands to run the motor.
