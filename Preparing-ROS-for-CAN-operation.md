@@ -67,3 +67,23 @@ sleep 2
 sudo ifconfig can0 up
 ```
 For the [gribot](https://gribot.org) project, we put it under `gribot/script`. This is fine for development, but has to be automatized in production.
+
+## Checking if CANOpen is working
+
+Now it is time to test if ROS can see CANOpen device. The system configuration used to do the tests is the following:
+
+* Ubuntu 18.04
+* ROS Melodic official distribution installed
+* Interface is available (you can see a can0 interface with ifconfig)
+* Keya brushless controller connected the the CAN bus with following parameters (configured via Keya configuration tool):
+  * ID: 11
+  * Baud rate: H125
+  * Heartbeat: 500ms
+  * Self start: Open
+You can now check if your computer is receiving packet from CANUSB et can0 device. Type `candump can0` and you should seen something like:
+```
+can0  70B   [1]  05
+can0  70B   [1]  05
+can0  70B   [1]  05
+...
+```
