@@ -10,3 +10,18 @@ The steps are the following:
 1.  The rest will come later :innocent:
 
 ## Setup SocketCAN for automatic startup
+
+In [Installing SocketCAN](https://github.com/gribot-robotics/documentation/wiki/Installing-SocketCAN) we put together information we collected on the way to start SocketCAN. However, we had to re-type all the commands each time we wanted to start it. We now need to configure it to make sure the whole SocketCAN stack starts automatically.
+
+### Loading SocketCAN drivers
+
+In order to automatically load SocketCAN drivers, you just have to create or modify the file /etc/modules as shown below.
+```
+# /etc/modules: kernel modules to load at boot time.
+#
+# This file contains the names of kernel modules that should be loaded # at boot time, one per line. Lines beginning with "#" are ignored.
+can
+can_raw
+can_dev
+```
+When you reboot the system, you should now see the modules with `lsmod`.
