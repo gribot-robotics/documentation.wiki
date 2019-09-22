@@ -25,3 +25,9 @@ can_raw
 can_dev
 ```
 When you reboot the system, you should now see the modules with `lsmod`.
+After having rebooted the system, you can chen if the modules have been correctly loaded with the command `lsmod`. You should see something like:
+```
+can_dev                28672  0
+can_raw                20480  0
+can                    24576  1 can_raw
+```
