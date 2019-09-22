@@ -30,7 +30,7 @@ To do
 
 To use CanUSB with SocketCAN, you have to establish a “link” between the drivers and the hardware. This is done with the following command:
 
-`sudo slcand -o -c -s8 /dev/ttyACM0 can0`
+`sudo slcand -o -c -s4 /dev/ttyACM0 can0`
 
 The -s parameter allow to configure different interface speed as indicated below.
 
