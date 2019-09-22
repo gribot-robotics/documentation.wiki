@@ -32,6 +32,8 @@ To use CanUSB with SocketCAN, you have to establish a “link” between the dri
 
 `sudo slcand -o -c -s4 /dev/ttyACM0 can0`
 
+`sudo ifconfig can0 up`
+
 The -s parameter allow to configure different interface speed as indicated below.
 
 | ASCII Command | CAN Bitrate |
