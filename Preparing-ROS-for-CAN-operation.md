@@ -19,7 +19,8 @@ In order to automatically load SocketCAN drivers, you just have to create or mod
 ```
 # /etc/modules: kernel modules to load at boot time.
 #
-# This file contains the names of kernel modules that should be loaded # at boot time, one per line. Lines beginning with "#" are ignored.
+# This file contains the names of kernel modules that should be loaded # at boot time, one per line.
+# Lines beginning with "#" are ignored.
 can
 can_raw
 can_dev
