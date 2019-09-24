@@ -94,7 +94,7 @@ Type the following command:
 ```
 cansend can0 60B#23.00.20.01.f4.01.00.00
 ```
-This will tell controller with id 11 to run the motor at 1000rpm. The motor should run for a small while. If you want to run it longer, you have to re-submit the command.
+This will tell controller with id 11 to run the motor at 500rpm. The motor should run for a small while. If you want to run it longer, you have to re-submit the command.
 
 ## Testing if ros_canopen is working
 
