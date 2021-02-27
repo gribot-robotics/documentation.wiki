@@ -1,4 +1,7 @@
+As mentionned above, the idea of the _gribot_ project is to create a platform, both software and hardware, allowing to decline several agricultural robots. The first projet is a lawnmower robot for the maintenance of grass cover in fruit crops.
+
 The Gribot lawnmower specifications are the following:
+
 * Weight: 20 kg (±10%)
 * Maximum working speed: 1.8 km/h, or 0.5 m/s.
 * Travel speed: 1.8 km/h (movement between the recharging station and the working area)
