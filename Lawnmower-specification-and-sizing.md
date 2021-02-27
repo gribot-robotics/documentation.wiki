@@ -24,4 +24,21 @@ According to [wikipedia](https://en.wikipedia.org/wiki/Rolling_resistance), roll
 
 The relation between the rotational speed and wheel radius is given by:
 
-V=\alpha
+<img src="https://render.githubusercontent.com/render/math?math=V=2 \pi r \omega">
+
+where:
+
+V: speed in m/s
+
+r: wheel radius in m
+
+<img src="https://render.githubusercontent.com/render/math?math=\omega">: rotational speed in rad/s
+
+The rotational speed can be calculated from the linear speed as follows:
+
+<img src="https://render.githubusercontent.com/render/math?math=\omega = \frac{V}{r}">
+
+or, in our case:
+
+<img src="https://render.githubusercontent.com/render/math?math=\omega = \frac{0.5}{0.15} = 3.33 rad/s = 1.05 t/s = 63 t/min">
+
