@@ -24,3 +24,4 @@ According to [wikipedia](https://en.wikipedia.org/wiki/Rolling_resistance), roll
 
 The relation between the rotational speed and wheel radius is given by:
 
+V=\alpha
