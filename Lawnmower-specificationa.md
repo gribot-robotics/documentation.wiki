@@ -12,11 +12,11 @@ The Gribot lawnmower specifications are the following:
 * Maximum crossable slope: 45°.
 * Minimum passable obstacle height: 10cm.
 * Safety and protection of users and animals. 
-** Users and animals must not be allowed to come into contact with rotating parts.
-** The machine must stop when someone or an animal approaches too close.
-** The parts must stop when the machine tilts too much (e. g. lifting by someone).
+  * Users and animals must not be allowed to come into contact with rotating parts.
+  * The machine must stop when someone or an animal approaches too close.
+  * The parts must stop when the machine tilts too much (e. g. lifting by someone).
 * Remote access. 
-** Robot activation/disactivation.
-** Status information.
-** Position information.
-** Programming of the operating area.
+  * Robot activation/disactivation.
+  * Status information.
+  * Position information.
+  * Programming of the operating area.
